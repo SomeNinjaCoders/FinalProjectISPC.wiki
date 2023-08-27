@@ -9,3 +9,4 @@
 | Ponce María Elena              |  ponce.me@hotmail.com        | hechizera10      |
 |Nathalie Janet Pereyra          |nathaliejanetpereyra@gmail.com| Danitorey1907    |
 |Luna Daiana Alexsandra          |luna_padoru@hotmail.com       |  Nyarlanyan      |
+|Arevalo Luciano                 |luciann2121@gmail.com         |Luciano-Arevalo   |
