@@ -3,7 +3,7 @@
 | Nombre                         | Correo Electrónico           | Usuario Github   |   Rol             |
 |--------------------------------|----------------------------- |------------------| ------------------|
 |  Melisa Soledad Gulle          | melisasoledad139@gmail.com   | MelisaSG         |Desarrollador      |
-| Herrera Edgar                  | edgarherrera849@gmail.com    | EdgarHerrera2023 | Srum Master/Des.  |
+| Herrera Edgar                  | edgarherrera849@gmail.com    | EdgarHerrera2023 | Scrum Master/Des. |
 | Martin Ivan Ledesma            | martynledezma@gmail.com      | martyn2022       | Desarrollador     |
 | Ledesma Cristian Ezequiel      | cez27ledesma@gmail.com;      | EzequielLedesma  |Desarrollador      |
 | Ponce María Elena              |  ponce.me@hotmail.com        | hechizera10      |Desarrollador      |
