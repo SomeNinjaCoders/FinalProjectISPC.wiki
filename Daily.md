@@ -1,0 +1,1 @@
+Se observa lo que falta para ajustar y seguir con pagina web de nombre BLUE MOON, se ayudan Gulle Melisa Soledad y Ponce María Elena.
