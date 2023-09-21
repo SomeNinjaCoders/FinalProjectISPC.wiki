@@ -1,0 +1,3 @@
+Trabajo realizado por Martín Iván Ledesma Realizando el login y pensando en seguir en la construccion y en la mejora de su aporte. Nathalie Janet Pereyra estuvo muy enferma, en esta parte del proyecto hace su aporte y ayudando a que el proyecto cresca 
+Ponce María Elena comenta "enla wiki habria que aclarar que las  paginas que funcionan son: el index, el about y el login".Melisa Soledad Gulle revisan junto a Ponce María Elena lo que faltaria para terminar de pulir este tramo de este Sprint 1. Edgar Herrera aviso de los commit a realizar, nos volvemos a juntar antes del fin de semana.
+![image](https://github.com/SomeNinjaCoders/FinalProjectISPC/assets/132973538/29e46313-9cae-4ebd-85b8-d502ad5e7203)
