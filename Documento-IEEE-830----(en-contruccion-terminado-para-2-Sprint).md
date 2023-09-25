@@ -1,5 +1,4 @@
-
-
+[Aqui Documento IEEE](https://docs.google.com/document/d/1J4TorRt5zdHsgh1ccBSb1WhPai11EbLf7gyMuxXnEz4/edit)
 Especificación de requisitos de
 software
 Proyecto: Blue Moon
