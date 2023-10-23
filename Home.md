@@ -8,5 +8,5 @@
 | Ledesma Cristian Ezequiel      | cez27ledesma@gmail.com;      | EzequielLedesma  |Des. Dejo la carrera     |
 | Ponce María Elena              |  ponce.me@hotmail.com        | hechizera10      |Des.Dejo la carrera |
 |Nathalie Janet Pereyra          |nathaliejanetpereyra@gmail.com| Danitorey1907    |Desarrollador      |
-|Luna Daiana Alexsandra          |luna_padoru@hotmail.com       |  Nyarlanyan      |Desarrollador      |Dejo
+|Luna Daiana Alexsandra          |luna_padoru@hotmail.com       |  Nyarlanyan   dejo la carrera   |Desarrollador      |Dejo
 |Arevalo Luciano                 |luciann2121@gmail.com         |Luciano-Arevalo   |Des. Dejo la carrera     |
